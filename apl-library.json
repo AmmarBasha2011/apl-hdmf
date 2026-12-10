@@ -3,7 +3,7 @@
  "package": "hdmf",
  "version": "1.0.0",
  "title": "مكتبة hdmf للغة APL",
- "description": "مكتبة hdmf للغة APL. كلمات عربية للغة APL تلف حزمة hdmf.",
+ "description": "نمذجة البيانات الهرمية للمعايير العلمية بأسماء عربية: الإدخال والإخراج عبر HDF5.",
  "entry": "hdmf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
